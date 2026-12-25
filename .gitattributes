@@ -1,0 +1,8 @@
+* text=auto
+*.png binary
+*.jpg binary
+*.ogg binary
+*.bytes binary
+*.unity text merge=unityyamlmerge eol=lf
+*.asset text merge=unityyamlmerge eol=lf
+*.meta text merge=unityyamlmerge eol=lf
